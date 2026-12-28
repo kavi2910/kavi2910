@@ -87,7 +87,7 @@ A bilingual web-based agricultural marketplace designed to help farmers present 
 - Farmer dashboard.
 - Tamil and English interface support.
 
----
+
 
 ## 🎓 Education
 
@@ -100,17 +100,7 @@ Periyar University.
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=kavi2910&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavi2910&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
 
 ## 📫 Let's Connect
 
