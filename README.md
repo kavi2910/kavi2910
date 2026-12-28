@@ -24,6 +24,11 @@
 </div>
 
 ---
+ My Portfolio
+
+🚀 Check out my personal portfolio to explore my projects, skills, and work.
+
+✨ Visit My Portfolio Website
 
 ## 🌷 About Me
 
@@ -108,6 +113,7 @@ Periyar University.
 - 📍 Location: Namakkal, Tamil Nadu
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/kavitha-selvaraj-744072281)
 - 💻 GitHub: [kavi2910](https://github.com/kavi2910)
+- Portfolio:<a href="https://kavi2910.github.io/portfolio/"><u>https://kavi2910.github.io/portfolio/</u></a>
 
 <div align="center">
 
